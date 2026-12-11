@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-10T17:27:21Z",
+  "updated": "2026-12-11T18:50:39Z",
   "nifty": {
-    "price": 25719.45,
-    "change": -243.79,
-    "pct": -0.94
+    "price": 25921.8,
+    "change": 202.41,
+    "pct": 0.79
   },
   "sensex": {
-    "price": 83968.29,
-    "change": -544.26,
-    "pct": -0.64
+    "price": 84623.56,
+    "change": 783.9,
+    "pct": 0.94
   },
   "brent": {
-    "price": 90.31,
-    "change": 0.61,
-    "pct": 0.68
+    "price": 83.31,
+    "change": -4.86,
+    "pct": -5.51
   },
   "usdinr": {
-    "price": 92.66,
-    "change": 0.23,
-    "pct": 0.25
+    "price": 92.32,
+    "change": -0.34,
+    "pct": -0.37
   },
   "vix": {
-    "price": 14.52,
-    "change": 0.09,
-    "pct": 0.61
+    "price": 14.85,
+    "change": 0.32,
+    "pct": 2.24
   },
   "dii": {
-    "date": "10-Dec-2026",
-    "net": 3944.39
+    "date": "11-Dec-2026",
+    "net": 1272.32
   },
   "fii": {
-    "date": "10-Dec-2026",
-    "net": 4985.56
+    "date": "11-Dec-2026",
+    "net": -444.45
   }
 }
