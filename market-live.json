@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:50:36Z",
+  "updated": "2026-12-25T09:40:21Z",
   "nifty": {
     "price": 25280.4,
     "change": -245.56,
@@ -11,14 +11,14 @@
     "pct": -0.99
   },
   "brent": {
-    "price": 88.1,
-    "change": -0.35,
-    "pct": -0.4
+    "price": 88.22,
+    "change": -0.23,
+    "pct": -0.26
   },
   "usdinr": {
-    "price": 92.83,
-    "change": -0.01,
-    "pct": -0.01
+    "price": 92.93,
+    "change": 0.1,
+    "pct": 0.11
   },
   "vix": {
     "price": 12.65,
