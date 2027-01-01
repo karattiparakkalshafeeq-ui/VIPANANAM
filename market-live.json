@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-01T10:27:18Z",
+  "updated": "2027-01-01T18:23:12Z",
   "nifty": {
     "price": 25275.5,
     "change": -34.42,
     "pct": -0.14
   },
   "sensex": {
-    "price": 82154.55,
-    "change": -94.59,
-    "pct": -0.12
+    "price": 82228.83,
+    "change": -20.56,
+    "pct": -0.03
   },
   "brent": {
     "price": 90.26,
-    "change": null,
-    "pct": null
+    "change": 5.94,
+    "pct": 7.04
   },
   "usdinr": {
     "price": 93.56,
@@ -26,11 +26,11 @@
     "pct": -0.17
   },
   "dii": {
-    "date": "31-Dec-2026",
-    "net": 1282.5
+    "date": "01-Jan-2027",
+    "net": -1215.61
   },
   "fii": {
-    "date": "31-Dec-2026",
-    "net": 1492.62
+    "date": "01-Jan-2027",
+    "net": -683.65
   }
 }
